@@ -1,4 +1,4 @@
-# Gender Detection Using Convolutional Neural Network (CNN)
+# Gender Classification Using Convolutional Neural Network (CNN)
 
 ## 1. Project Overview
 
